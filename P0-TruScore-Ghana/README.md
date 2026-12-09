@@ -36,9 +36,14 @@ potential risks, evidence gaps and proposed safeguards.
 This project is an independent professional development
 case study, not an official audit or compliance certification.
 
+### Assessment Report
+
+- [Read the full assessment (PDF)](TruScore_Governance_Assessment.pdf)
+- [LaTeX source](TruScore_Governance_Assessment.tex)
+
 ### Status
 
-Final report under review.
+Completed — December 2026.
 
 ### Author
 
