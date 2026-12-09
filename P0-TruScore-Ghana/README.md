@@ -39,7 +39,7 @@ case study, not an official audit or compliance certification.
 ### Assessment Report
 
 - [Read the full assessment (PDF)](TruScore_Governance_Assessment.pdf)
-- [LaTeX source](TruScore_Governance_Assessment.tex)
+
 
 ### Status
 
